@@ -1,0 +1,157 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student ID Card Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Student ID Card Generator</h1>
+        <p>Enter student details to create your ID card.</p>
+
+        <div class="main">
+
+            <!-- Input Form -->
+            <div class="form">
+                <h2>Student Details</h2>
+
+                <input type="text" id="institute" placeholder="Institute Name"
+                value="SR Institute of Management & Technology">
+
+                <input type="text" id="batch" placeholder="Batch" value="2025-29">
+
+                <input type="text" id="name" placeholder="Student Name">
+
+                <input type="text" id="course" placeholder="Course">
+
+                <input type="text" id="branch" placeholder="Branch">
+
+                <input type="text" id="idno" placeholder="Student ID">
+
+                <input type="text" id="father" placeholder="Father's Name">
+
+                <input type="text" id="contact" placeholder="Contact Number">
+
+                <input type="date" id="dob">
+
+                <input type="text" id="blood" placeholder="Blood Group">
+
+                <input type="text" id="address" placeholder="Address">
+
+                <input type="text" id="emergency" placeholder="Emergency Number">
+
+                <label>Student Photo</label>
+                <input type="file" id="photo" accept="image/*">
+
+                <label>Campus Image</label>
+                <input type="file" id="campus" accept="image/*">
+
+            </div>
+
+            <!-- ID Card Preview -->
+            <div class="preview">
+
+                <div class="cards">
+
+                    <!-- Front Side -->
+                    <div>
+                        <h3>FRONT SIDE</h3>
+
+                        <div class="id-card">
+
+                            <div class="header">
+                                <div class="logo">SR</div>
+
+                                <div>
+                                    <h2 id="outInstitute">
+                                        SR INSTITUTE OF MANAGEMENT & TECHNOLOGY
+                                    </h2>
+                                    <small>B.TECH | M.TECH | MBA | B.VOC</small>
+                                </div>
+                            </div>
+
+                            <div class="front-content">
+
+                                <div class="photo">
+                                    <img id="outPhoto" alt="Student Photo">
+                                    <span id="photoText">STUDENT PHOTO</span>
+                                </div>
+
+                                <div class="student-info">
+                                    <h3>BATCH: <span id="outBatch">2025-29</span></h3>
+
+                                    <h2 id="outName">—</h2>
+
+                                    <p>Course: <span id="outCourse">—</span></p>
+
+                                    <p>Branch: <span id="outBranch">—</span></p>
+
+                                    <p>ID No.: <span id="outId">—</span></p>
+                                </div>
+
+                            </div>
+
+                            <div class="front-footer">
+                                STUDENT IDENTITY CARD - VALID FOR DISPLAYED BATCH
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- Back Side -->
+                    <div>
+                        <h3>BACK SIDE</h3>
+
+                        <div class="id-card">
+
+                            <div class="back-header">
+                                PERSONAL INFORMATION
+                            </div>
+
+                            <div class="details">
+
+                                <p>Father's Name <span id="outFather">—</span></p>
+
+                                <p>Contact No. <span id="outContact">—</span></p>
+
+                                <p>Date of Birth <span id="outDob">—</span></p>
+
+                                <p>Blood Group <span id="outBlood">—</span></p>
+
+                                <p>Mailing Address <span id="outAddress">—</span></p>
+
+                                <p>Emergency No. <span id="outEmergency">—</span></p>
+
+                            </div>
+
+                            <div class="campus">
+                                <img id="outCampus" alt="Campus">
+                                <h3>INSTITUTE CAMPUS</h3>
+                            </div>
+
+                            <div class="back-footer">
+                                If this card is found, please return it to institute office.
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+
+                <button onclick="window.print()">Print ID Card</button>
+
+                <button onclick="resetForm()">Reset</button>
+
+            </div>
+
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
